@@ -13,10 +13,11 @@
 #include <string>
 using namespace std;
 
-void getRegInfo(string&, int&);
-bool isLower(int, int);
-void showLowest(string, int);
+void getRegInfo(string&, int&);// gets the name of the region and number of accidents
+bool isLower(int, int); //compares and gets the lowest
+void showLowest(string, int); // displays name of the lowest
 
+//Math comparing
 int main()
 {
 	string regionName, lowestRegion;
@@ -36,6 +37,7 @@ int main()
 	showLowest(lowestRegion, lowestAccidents);
 	return 0;
 }
+//gets the name and displays
 void getRegInfo(string& name, int& accidents) {
 	do {
 		cout << "enter region name: ";
@@ -47,9 +49,11 @@ void getRegInfo(string& name, int& accidents) {
 		}
 	} while (accidents < 0);
 }
+//compapres the two
 bool isLower(int value1, int value2) {
 	return value1 < value2;
 }
+//displays the name of the lowest region
 void showLowest(string region, int accidents) {
 	cout << "safest region:" << region << " with " << accidents << " accidents.\n";
 }
